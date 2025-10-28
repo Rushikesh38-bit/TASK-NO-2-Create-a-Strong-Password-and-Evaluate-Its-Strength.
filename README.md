@@ -26,7 +26,7 @@ The objective of this task is to understand what makes a password strong by crea
 - Password: S3cure!Pa$$wOrd2025
 - Result:
     - Score: 100%
-    - Feedback: Excellent password — long (18 chars), random, uses all character classes
+    - Feedback: Excellent password — long (19 chars), random, uses all character classes
 - Analysis: Nearly impossible to brute force in reasonable time, highly secure
   
   📸 Very Strong Password Testing Screenshots
